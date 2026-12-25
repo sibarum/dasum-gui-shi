@@ -547,4 +547,5 @@ Things to avoid in native-image:
 
 ## License
 
-See `LICENSE.txt`.
+Source code is under the Apache License 2.0 ([LICENSE](LICENSE)), and documentation under CC BY 4.0
+([LICENSE-docs](LICENSE-docs)). See [NOTICE](NOTICE).
